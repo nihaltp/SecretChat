@@ -1,5 +1,7 @@
 # Secret Chat
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE) [![Platform: Android](https://img.shields.io/badge/Platform-Android-green.svg?style=for-the-badge)](#) [![Total Github Downloads (All Assets)](https://img.shields.io/github/downloads/nihaltp/secretchat/total?style=for-the-badge&logo=github)](https://github.com/nihaltp/secretchat/releases/latest)
+
 A local area network (LAN) messaging application that allows you to chat with friends and colleagues without an internet connection.
 
 ---
